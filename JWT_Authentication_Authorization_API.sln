@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37216.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "JWT_Authentication_Authorization_API", "JWT_Authentication_Authorization_API\JWT_Authentication_Authorization_API.csproj", "{19EC6D47-527C-4F34-9C52-0258C97FE090}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{19EC6D47-527C-4F34-9C52-0258C97FE090}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{19EC6D47-527C-4F34-9C52-0258C97FE090}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{19EC6D47-527C-4F34-9C52-0258C97FE090}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{19EC6D47-527C-4F34-9C52-0258C97FE090}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C706726E-B037-4E07-93A7-541E1BE778A8}
+	EndGlobalSection
+EndGlobal

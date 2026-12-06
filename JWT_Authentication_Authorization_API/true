@@ -1,0 +1,45 @@
+<?xml version="1.0"?>
+<doc>
+    <assembly>
+        <name>JWT_Authentication_Authorization_API</name>
+    </assembly>
+    <members>
+        <member name="T:JWT_Authentication_Authorization_API.Controllers.AuthController">
+            <summary>
+            AuthController, kullanıcıların kimlik doğrulama
+            </summary>
+        </member>
+        <member name="M:JWT_Authentication_Authorization_API.Controllers.AuthController.Login(JWT_Authentication_Authorization_API.ApiModels.Requests.AuthLoginRequest)">
+            <summary>
+            Login icin Token Alma
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+        <member name="T:JWT_Authentication_Authorization_API.Controllers.ProductsController">
+            <summary>
+            Ürün Liste,Ekleme ve Id bazlı getirme işlemleri için kullanılan controller
+            </summary>
+        </member>
+        <member name="M:JWT_Authentication_Authorization_API.Controllers.ProductsController.GetProductsAll">
+            <summary>
+            Tüm ürünleri getirme
+            </summary>
+            <returns></returns>
+        </member>
+        <member name="M:JWT_Authentication_Authorization_API.Controllers.ProductsController.GetProductById(System.Int32)">
+            <summary>
+            Id bazlı ürün getirme
+            </summary>
+            <param name="productId"></param>
+            <returns></returns>
+        </member>
+        <member name="M:JWT_Authentication_Authorization_API.Controllers.ProductsController.ProductAdd(JWT_Authentication_Authorization_API.ApiModels.Requests.ProductRequest)">
+            <summary>
+            Urun Ekleme
+            </summary>
+            <param name="request"></param>
+            <returns></returns>
+        </member>
+    </members>
+</doc>
